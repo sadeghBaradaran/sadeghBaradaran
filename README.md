@@ -33,10 +33,3 @@
 | [terraform-iac-stack](https://github.com/sadeghBaradaran/terraform-iac-stack) | Reusable AWS stack: VPC, EC2, S3, IAM modules, S3 + DynamoDB remote state, dev/staging/prod environments | Terraform, AWS |
 | [aws-localstack-lab](https://github.com/sadeghBaradaran/aws-localstack-lab) | Test AWS infrastructure locally with LocalStack and Terraform, no cloud bill | Docker, Terraform, LocalStack |
 | [sample-kube-project](https://github.com/sadeghBaradaran/sample-kube-project) | Multi-service voting app on Kubernetes with Postgres, Redis, ingress and autoscaling | Kubernetes, Rancher |
-
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sadeghBaradaran&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadeghBaradaran&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</p>
