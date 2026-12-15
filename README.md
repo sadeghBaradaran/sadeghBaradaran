@@ -16,8 +16,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sadeq--baradaran-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadeq-baradaran)
 [![Email Sadegh](https://img.shields.io/badge/Email-sadegh.baradaran.dev%40gmail.com-0f766e?style=flat&logo=gmail&logoColor=white)](mailto:sadegh.baradaran.dev@gmail.com)
 
-Open to remote roles and relocation within Europe
-
 </div>
 
 I build and operate production Kubernetes platforms across AWS and on-premises infrastructure for telecom and digital advertising companies. At VOX Solutions, I lead the migration to AWS and operate a multi-tenant data platform serving **8 telecom operators**.
@@ -31,7 +29,7 @@ I build and operate production Kubernetes platforms across AWS and on-premises i
 | **10+ environments** | I operated production and staging K3s environments for telecom customers. |
 | **20 nodes** | I manage three on-premises K3s clusters for the data platform. |
 
-## 🧭 How I work
+## 🧭 How I build and run platforms
 
 - **GitOps.** I use Argo CD ApplicationSets to deploy services across environments and keep environment-specific settings in Git.
 - **Security.** I replaced long-lived AWS credentials with GitHub Actions OIDC and EKS Pod Identity, separating CI access from workload permissions. I manage secrets through AWS Secrets Manager, Vault and External Secrets.
@@ -54,8 +52,7 @@ I built reusable Terraform modules for AWS networking, compute, storage and IAM.
 
 [See how the modules fit together](https://github.com/sadeghBaradaran/terraform-iac-stack/blob/main/main.tf) · [Compare environments](https://github.com/sadeghBaradaran/terraform-iac-stack/tree/main/environments)
 
-<details>
-<summary><strong>Full technology stack</strong></summary>
+## 🛠️ Full technology stack
 
 | Area | Tools |
 | --- | --- |
@@ -68,4 +65,6 @@ I built reusable Terraform modules for AWS networking, compute, storage and IAM.
 | Data & messaging | Kafka (Strimzi), PostgreSQL, Redis, MinIO, Dremio, Spark |
 | Scripting & AI tooling | Python, Bash, Ollama, n8n, MCP |
 
-</details>
+## 📫 Get in touch
+
+I'm open to remote roles and relocation within Europe. [Email me](mailto:sadegh.baradaran.dev@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/sadeq-baradaran).
